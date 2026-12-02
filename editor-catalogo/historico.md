@@ -4,13 +4,25 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 160  
-Última atualização: 02/12/2026, 16:18  
+Total de sessões registradas: 161  
+Última atualização: 02/12/2026, 16:23  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 02/12/2026, 16:23 — Fabiana Cunha Bleyer
+
+Sessão 161 · 1 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 1 descritivo
+
+- **[DESCRITIVO]** `4151100` RESINA ACRILICA RAAQ PO COR Nº 62
+    - Descritivo: "" → "Características: a resina acrílica ativada quimicamente na cor 62 é um biomaterial odontológico à base de polimetilmetacrilato pigmentado em tom claro 62, desenvolvido para polimerizar em temperatura ambiente sem necessidade de calor. Possui granulação fina que proporciona bom escoamento, adaptação marginal e lisura superficial após o acabamento. Usado em pequenos consertos em dentes artificiais de próteses totais. Utiliza-se misturando com monômero de metilmetacrilato.
+Apresentação: frasco de 80g contendo o pó com dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."
+
+<!-- sessao:{"data":"2026-12-02T19:23:40.447Z","autor":"Fabiana Cunha Bleyer","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4151100","material":"RESINA ACRILICA RAAQ PO COR Nº 62","campos":[{"campo":"descritivo","de":"","para":"Características: a resina acrílica ativada quimicamente na cor 62 é um biomaterial odontológico à base de polimetilmetacrilato pigmentado em tom claro 62, desenvolvido para polimerizar em temperatura ambiente sem necessidade de calor. Possui granulação fina que proporciona bom escoamento, adaptação marginal e lisura superficial após o acabamento. Usado em pequenos consertos em dentes artificiais de próteses totais. Utiliza-se misturando com monômero de metilmetacrilato.\nApresentação: frasco de 80g contendo o pó com dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."}]}]} -->
 
 ## 02/12/2026, 16:18 — Fabiana Cunha Bleyer
 
