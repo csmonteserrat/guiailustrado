@@ -4,13 +4,27 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 155  
-Última atualização: 02/12/2026, 14:42  
+Total de sessões registradas: 156  
+Última atualização: 02/12/2026, 14:57  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 02/12/2026, 14:57 — Fabiana Cunha Bleyer
+
+Sessão 156 · 1 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 1 descritivo
+
+- **[DESCRITIVO]** `4151092` RESINA ACRILICA PATTERN KIT PO+LIQ
+    - Descritivo: "" → "Características: a resina acrílica pattern é um material autopolimerizável de baixa contração, garantindo alta estabilidade dimensional, dureza e resistência mecânica, Pigmentada em vermelho vivo facilitando a visualização dos limites e margens.
+Apresentação: kit contendo 1 frasco de pó (100g), 1 frasco de líquido (100ml), 2 potes Dappen, 1 pincel e 1 pipeta dosadora..
+Com dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."
+    - Unidade de compra: "" → "Kit"
+
+<!-- sessao:{"data":"2026-12-02T17:57:27.127Z","autor":"Fabiana Cunha Bleyer","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4151092","material":"RESINA ACRILICA PATTERN KIT PO+LIQ","campos":[{"campo":"descritivo","de":"","para":"Características: a resina acrílica pattern é um material autopolimerizável de baixa contração, garantindo alta estabilidade dimensional, dureza e resistência mecânica, Pigmentada em vermelho vivo facilitando a visualização dos limites e margens.\nApresentação: kit contendo 1 frasco de pó (100g), 1 frasco de líquido (100ml), 2 potes Dappen, 1 pincel e 1 pipeta dosadora..\nCom dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."},{"campo":"unidade_compra","de":"","para":"Kit"}]}]} -->
 
 ## 02/12/2026, 14:42 — Fabiana Cunha Bleyer
 
