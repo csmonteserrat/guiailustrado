@@ -4,13 +4,26 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 156  
-Última atualização: 02/12/2026, 14:57  
+Total de sessões registradas: 157  
+Última atualização: 02/12/2026, 15:26  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 02/12/2026, 15:26 — Fabiana Cunha Bleyer
+
+Sessão 157 · 1 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 1 descritivo
+
+- **[DESCRITIVO]** `4151093` RESINA ACRILICA PO COR Nº 60
+    - Descritivo: "" → "Características: é um polímero à base de metacrilato, com pigmentos na cor número 60, usado em prótese dentária e laboratório odontológico. Utiliza-se misturando com monômero acrílico compatível.
+Apresentação: frasco de 78g contendo o pó com dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."
+    - Unidade de compra: "" → "Frasco"
+
+<!-- sessao:{"data":"2026-12-02T18:26:19.658Z","autor":"Fabiana Cunha Bleyer","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4151093","material":"RESINA ACRILICA PO COR Nº 60","campos":[{"campo":"descritivo","de":"","para":"Características: é um polímero à base de metacrilato, com pigmentos na cor número 60, usado em prótese dentária e laboratório odontológico. Utiliza-se misturando com monômero acrílico compatível.\nApresentação: frasco de 78g contendo o pó com dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."},{"campo":"unidade_compra","de":"","para":"Frasco"}]}]} -->
 
 ## 02/12/2026, 14:57 — Fabiana Cunha Bleyer
 
