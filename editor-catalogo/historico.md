@@ -4,13 +4,28 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 151  
-Última atualização: 02/12/2026, 13:22  
+Total de sessões registradas: 152  
+Última atualização: 02/12/2026, 14:14  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 02/12/2026, 14:14 — Fabiana Cunha Bleyer
+
+Sessão 152 · 1 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 1 descritivo
+
+- **[DESCRITIVO]** `4151087` REFIL MAT MOLD (IMPRESSAO) PASTA BASE/PASTA CATAL PENTAMIX (PROTESE)
+    - Descritivo: "" → "Características: material de moldagem elastomérico à base de poliéter, hidrofílico, de tempo regular, desenvolvido com menor rigidez pós-presa  facilitando a remoção da boca e do modelo de gesso sem comprometer a precisão dimensional. Projetada para usar com o misturador automático Pentamix.
+Indicação: moldagem funcional para próteses totais com moldeira individual.
+Apresentação: refil com 2 pastas base (300 ml cada) e 2 catalisadores (60 ml cada), na viscosidade Medium Body (média/regular) e Heavy Body (pesada/alta).
+Com dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA."
+    - Unidade de compra: "" → "Caixa"
+
+<!-- sessao:{"data":"2026-12-02T17:14:04.570Z","autor":"Fabiana Cunha Bleyer","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4151087","material":"REFIL MAT MOLD (IMPRESSAO) PASTA BASE/PASTA CATAL PENTAMIX (PROTESE)","campos":[{"campo":"descritivo","de":"","para":"Características: material de moldagem elastomérico à base de poliéter, hidrofílico, de tempo regular, desenvolvido com menor rigidez pós-presa  facilitando a remoção da boca e do modelo de gesso sem comprometer a precisão dimensional. Projetada para usar com o misturador automático Pentamix.\nIndicação: moldagem funcional para próteses totais com moldeira individual.\nApresentação: refil com 2 pastas base (300 ml cada) e 2 catalisadores (60 ml cada), na viscosidade Medium Body (média/regular) e Heavy Body (pesada/alta).\nCom dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA."},{"campo":"unidade_compra","de":"","para":"Caixa"}]}]} -->
 
 ## 02/12/2026, 13:22 — Fabiana Cunha Bleyer
 
