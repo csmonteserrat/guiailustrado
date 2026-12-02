@@ -4,13 +4,27 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 168  
-Última atualização: 02/12/2026, 17:45  
+Total de sessões registradas: 169  
+Última atualização: 02/12/2026, 18:05  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 02/12/2026, 18:05 — Fabiana Cunha Bleyer
+
+Sessão 169 · 1 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 1 descritivo
+
+- **[DESCRITIVO]** `4150696` SUPORTE PARA APARELHO DE PROFILAXIA
+    - Descritivo: "" → "Características: É um acessório auxiliar utilizado em consultórios odontológicos para acomodar e estabilizar equipamentos durante os procedimentos clínicos. São acopladas à coluna do refletor/equipo ou como suporte de parede fixado na alvenaria, com braço articulado, ideal para salas com espaço reduzido. São compostas por polímeros de alta resistência (como ABS injetado ou poliestireno de alto impacto) com aditivos anti-amarelamento, além de componentes metálicos na abraçadeira de fixação.
+Apresentação: Bandeja de coluna fornecida em unidade única, acompanhada de abraçadeira/parafusos de fixação para o tubo refletor. 
+Com dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."
+    - Unidade de compra: "" → "Unidade"
+
+<!-- sessao:{"data":"2026-12-02T21:05:28.653Z","autor":"Fabiana Cunha Bleyer","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4150696","material":"SUPORTE PARA APARELHO DE PROFILAXIA","campos":[{"campo":"descritivo","de":"","para":"Características: É um acessório auxiliar utilizado em consultórios odontológicos para acomodar e estabilizar equipamentos durante os procedimentos clínicos. São acopladas à coluna do refletor/equipo ou como suporte de parede fixado na alvenaria, com braço articulado, ideal para salas com espaço reduzido. São compostas por polímeros de alta resistência (como ABS injetado ou poliestireno de alto impacto) com aditivos anti-amarelamento, além de componentes metálicos na abraçadeira de fixação.\nApresentação: Bandeja de coluna fornecida em unidade única, acompanhada de abraçadeira/parafusos de fixação para o tubo refletor. \nCom dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."},{"campo":"unidade_compra","de":"","para":"Unidade"}]}]} -->
 
 ## 02/12/2026, 17:45 — Fabiana Cunha Bleyer
 
