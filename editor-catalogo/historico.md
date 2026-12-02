@@ -4,13 +4,24 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 153  
-Última atualização: 02/12/2026, 14:15  
+Total de sessões registradas: 154  
+Última atualização: 02/12/2026, 14:24  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 02/12/2026, 14:24 — Fabiana Cunha Bleyer
+
+Sessão 154 · 1 alteração(ões)
+
+**Resumo:** 1 foto
+
+- **[FOTO]** `4151087` REFIL MAT MOLD (IMPRESSAO) PASTA BASE/PASTA CATAL PENTAMIX (PROTESE)
+    - foto substituída · imagens/4151087.jpg
+
+<!-- sessao:{"data":"2026-12-02T17:24:03.562Z","autor":"Fabiana Cunha Bleyer","origem":"","alteracoes":[{"tipo":"imagem","codigo":"4151087","material":"REFIL MAT MOLD (IMPRESSAO) PASTA BASE/PASTA CATAL PENTAMIX (PROTESE)","resumo":"foto substituída · imagens/4151087.jpg"}]} -->
 
 ## 02/12/2026, 14:15 — Caio César Borges de Oliveira
 
