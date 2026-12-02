@@ -4,13 +4,24 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 149  
-Última atualização: 02/12/2026, 11:42  
+Total de sessões registradas: 150  
+Última atualização: 02/12/2026, 13:12  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 02/12/2026, 13:12 — Fabiana Cunha Bleyer
+
+Sessão 150 · 1 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 1 descritivo
+
+- **[DESCRITIVO]** `4150792` AVENTAL DE CHUMBO ADULTO COM PROTETOR TIREOIDE 90X60CM
+    - Descritivo: "Avental de chumbo. Fabricado em nylon emborrachado, possui proteção interna de borracha plumbífera flexível (equivalente a 0,25 mm de PB) e protetor de tireoide integrado. Sem proteção nas costas. Modelo unissex, indicado para pacientes adultos. Medidas: 90 cm x 60 cm. Peso: 2,730 kg. O avental de chumbo é indicado para a contenção de radiação e proteção de pacientes que serão expostos a procedimentos radiográficos. Apresentação: embalagem plástica, com informações do modelo, constando os dados de identificação, procedência, validade, garantia, nº do lote de fabricação gravados no corpo da peça, o que permite a rastreabilidade, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA" → "Avental de chumbo. Fabricado em nylon emborrachado, possui proteção interna de borracha plumbífera flexível (equivalente a 0,25 mm de PB) e protetor de tireoide integrado. Sem proteção nas costas. Modelo unissex, indicado para pacientes adultos. Medidas: 76 cm x 60 cm espessura de 0,25mm. O avental de chumbo é indicado para a contenção de radiação e proteção de pacientes que serão expostos a procedimentos radiográficos. Apresentação: embalagem plástica, com informações do modelo, constando os dados de identificação, procedência, validade, garantia, nº do lote de fabricação gravados no corpo da peça, o que permite a rastreabilidade, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA"
+
+<!-- sessao:{"data":"2026-12-02T16:12:10.742Z","autor":"Fabiana Cunha Bleyer","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4150792","material":"AVENTAL DE CHUMBO ADULTO COM PROTETOR TIREOIDE 90X60CM","campos":[{"campo":"descritivo","de":"Avental de chumbo. Fabricado em nylon emborrachado, possui proteção interna de borracha plumbífera flexível (equivalente a 0,25 mm de PB) e protetor de tireoide integrado. Sem proteção nas costas. Modelo unissex, indicado para pacientes adultos. Medidas: 90 cm x 60 cm. Peso: 2,730 kg. O avental de chumbo é indicado para a contenção de radiação e proteção de pacientes que serão expostos a procedimentos radiográficos. Apresentação: embalagem plástica, com informações do modelo, constando os dados de identificação, procedência, validade, garantia, nº do lote de fabricação gravados no corpo da peça, o que permite a rastreabilidade, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA","para":"Avental de chumbo. Fabricado em nylon emborrachado, possui proteção interna de borracha plumbífera flexível (equivalente a 0,25 mm de PB) e protetor de tireoide integrado. Sem proteção nas costas. Modelo unissex, indicado para pacientes adultos. Medidas: 76 cm x 60 cm espessura de 0,25mm. O avental de chumbo é indicado para a contenção de radiação e proteção de pacientes que serão expostos a procedimentos radiográficos. Apresentação: embalagem plástica, com informações do modelo, constando os dados de identificação, procedência, validade, garantia, nº do lote de fabricação gravados no corpo da peça, o que permite a rastreabilidade, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA"}]}]} -->
 
 ## 02/12/2026, 11:42 — Caio César Borges de Oliveira
 
