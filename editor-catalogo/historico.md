@@ -4,13 +4,26 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 165  
-Última atualização: 02/12/2026, 17:09  
+Total de sessões registradas: 166  
+Última atualização: 02/12/2026, 17:10  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 02/12/2026, 17:10 — Fabiana Cunha Bleyer
+
+Sessão 166 · 1 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 1 descritivo
+
+- **[DESCRITIVO]** `4151107` RESINA ACRILICA TERMO POLIMERIZANTE ROSA
+    - Descritivo: "" → "Características: É um material odontológico à base de polimetilmetacrilato que exige aquecimento (em banho de água ou micro-ondas) para completar a polimerização. Amplamente utilizado em laboratórios para reproduzir o tecido gengival na confecção de bases de próteses dentárias. Tem baixa contração de polimerização, elevada rigidez à flexão e alta resistência ao manchamento ao longo do tempo.
+Apresentação: frasco de 1Kg de pó nas cores rosa claro, rosa médio e rosa escuro com ou sem veias. Frascos com dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."
+    - Unidade de compra: "" → "Frasco"
+
+<!-- sessao:{"data":"2026-12-02T20:10:37.931Z","autor":"Fabiana Cunha Bleyer","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4151107","material":"RESINA ACRILICA TERMO POLIMERIZANTE ROSA","campos":[{"campo":"descritivo","de":"","para":"Características: É um material odontológico à base de polimetilmetacrilato que exige aquecimento (em banho de água ou micro-ondas) para completar a polimerização. Amplamente utilizado em laboratórios para reproduzir o tecido gengival na confecção de bases de próteses dentárias. Tem baixa contração de polimerização, elevada rigidez à flexão e alta resistência ao manchamento ao longo do tempo.\nApresentação: frasco de 1Kg de pó nas cores rosa claro, rosa médio e rosa escuro com ou sem veias. Frascos com dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."},{"campo":"unidade_compra","de":"","para":"Frasco"}]}]} -->
 
 ## 02/12/2026, 17:09 — Ana Carolina Oliveira Peres
 
