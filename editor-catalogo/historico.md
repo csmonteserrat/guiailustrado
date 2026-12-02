@@ -4,13 +4,29 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 145  
-Última atualização: 02/12/2026, 08:53  
+Total de sessões registradas: 146  
+Última atualização: 02/12/2026, 08:55  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 02/12/2026, 08:55 — Caio César Borges de Oliveira
+
+Sessão 146 · 1 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 1 descritivo
+
+- **[DESCRITIVO]** `4150727` RESINA FOTOPOLIMERIZAVEL COR A4 DENTINA
+    - Nome no descritivo: "RESINA FOTOPOLIMERIZÁVEL A4 DENTINA (OPACA)" → "RESINA FOTOPOLIMERIZÁVEL A4 DENTINA"
+    - Descritivo: "Características: resina fotopolimerizável composta por cargas inorgânicas de vidro de bário e sílica microparticulada com tamanho médio de 0,8 µm. Cor A4 opaca. Opalescência e fluorescência compatíveis com a estrutura dental. Possui elevadas propriedades mecânicas e índice de desgaste similar às estruturas dentais. 
+ Indicação: restaurações estéticas em dentes anteriores e posteriores.
+ Apresentação: embalagem primária: seringa plástica rosqueável com tampa em rosca, contendo 4 g do produto. Embalagem secundária: caixa de papel contendo dados de identificação, lote, procedência e rastreabilidade, responsável técnico, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA." → "Características: resina fotopolimerizável composta por cargas inorgânicas de vidro de bário e sílica microparticulada com tamanho médio de 0,8 µm. Cor A4. Opalescência e fluorescência compatíveis com a estrutura dental. Possui elevadas propriedades mecânicas e índice de desgaste similar às estruturas dentais. 
+ Indicação: restaurações estéticas em dentes anteriores e posteriores.
+ Apresentação: embalagem primária: seringa plástica rosqueável com tampa em rosca, contendo 4 g do produto. Embalagem secundária: caixa de papel contendo dados de identificação, lote, procedência e rastreabilidade, responsável técnico, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA."
+
+<!-- sessao:{"data":"2026-12-02T11:55:39.867Z","autor":"Caio César Borges de Oliveira","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4150727","material":"RESINA FOTOPOLIMERIZAVEL COR A4 DENTINA","campos":[{"campo":"nome_descritivo","de":"RESINA FOTOPOLIMERIZÁVEL A4 DENTINA (OPACA)","para":"RESINA FOTOPOLIMERIZÁVEL A4 DENTINA"},{"campo":"descritivo","de":"Características: resina fotopolimerizável composta por cargas inorgânicas de vidro de bário e sílica microparticulada com tamanho médio de 0,8 µm. Cor A4 opaca. Opalescência e fluorescência compatíveis com a estrutura dental. Possui elevadas propriedades mecânicas e índice de desgaste similar às estruturas dentais. \n Indicação: restaurações estéticas em dentes anteriores e posteriores.\n Apresentação: embalagem primária: seringa plástica rosqueável com tampa em rosca, contendo 4 g do produto. Embalagem secundária: caixa de papel contendo dados de identificação, lote, procedência e rastreabilidade, responsável técnico, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA.","para":"Características: resina fotopolimerizável composta por cargas inorgânicas de vidro de bário e sílica microparticulada com tamanho médio de 0,8 µm. Cor A4. Opalescência e fluorescência compatíveis com a estrutura dental. Possui elevadas propriedades mecânicas e índice de desgaste similar às estruturas dentais. \n Indicação: restaurações estéticas em dentes anteriores e posteriores.\n Apresentação: embalagem primária: seringa plástica rosqueável com tampa em rosca, contendo 4 g do produto. Embalagem secundária: caixa de papel contendo dados de identificação, lote, procedência e rastreabilidade, responsável técnico, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA."}]}]} -->
 
 ## 02/12/2026, 08:53 — Caio César Borges de Oliveira
 
