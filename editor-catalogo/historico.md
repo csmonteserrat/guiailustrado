@@ -4,13 +4,26 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 163  
-Última atualização: 02/12/2026, 16:36  
+Total de sessões registradas: 164  
+Última atualização: 02/12/2026, 16:48  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 02/12/2026, 16:48 — Fabiana Cunha Bleyer
+
+Sessão 164 · 1 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 1 descritivo
+
+- **[DESCRITIVO]** `4151103` RESINA ACRILICA RAAQ PO INCOLOR (1KG)
+    - Descritivo: "" → "Características: pó de resina acrílica ativada quimicamente e incolor é um biomaterial odontológico à base de polimetilmetacrilato desenvolvido para polimerizar em temperatura ambiente sem necessidade de calor. Após o acabamento, resulta em uma peça cristalina e discreta. Usado em reembasamento de próteses totais e confecção de moldeiras individuais. Utiliza-se misturando com monômero líquido.
+Apresentação: frasco de 1Kg de pó incolor com dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."
+    - Unidade de compra: "" → "Frasco"
+
+<!-- sessao:{"data":"2026-12-02T19:48:47.424Z","autor":"Fabiana Cunha Bleyer","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4151103","material":"RESINA ACRILICA RAAQ PO INCOLOR (1KG)","campos":[{"campo":"descritivo","de":"","para":"Características: pó de resina acrílica ativada quimicamente e incolor é um biomaterial odontológico à base de polimetilmetacrilato desenvolvido para polimerizar em temperatura ambiente sem necessidade de calor. Após o acabamento, resulta em uma peça cristalina e discreta. Usado em reembasamento de próteses totais e confecção de moldeiras individuais. Utiliza-se misturando com monômero líquido.\nApresentação: frasco de 1Kg de pó incolor com dados de identificação, lote, procedência, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na Anvisa."},{"campo":"unidade_compra","de":"","para":"Frasco"}]}]} -->
 
 ## 02/12/2026, 16:36 — Fabiana Cunha Bleyer
 
