@@ -4,13 +4,34 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 144  
-Última atualização: 02/12/2026, 08:52  
+Total de sessões registradas: 145  
+Última atualização: 02/12/2026, 08:53  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 02/12/2026, 08:53 — Caio César Borges de Oliveira
+
+Sessão 145 · 6 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 6 descritivo
+
+- **[DESCRITIVO]** `4150736` RESINA FOTOPOLIMERIZAVEL COR A1 ESMALTE
+    - Nome no descritivo: "" → "RESINA FOTOPOLIMERIZÁVEL A1 ESMALTE"
+- **[DESCRITIVO]** `4150726` RESINA FOTOPOLIMERIZAVEL COR A4 ESMALTE
+    - Nome no descritivo: "" → "RESINA FOTOPOLIMERIZÁVEL A4 ESMALTE"
+- **[DESCRITIVO]** `4150721` RESINA FOTOPOLIMERIZAVEL COR B2 ESMALTE
+    - Nome no descritivo: "" → "RESINA FOTOPOLIMERIZÁVEL B2 ESMALTE"
+- **[DESCRITIVO]** `4150720` RESINA FOTOPOLIMERIZAVEL COR B3 ESMALTE
+    - Nome no descritivo: "" → "RESINA FOTOPOLIMERIZÁVEL B3 ESMALTE"
+- **[DESCRITIVO]** `4150719` RESINA FOTOPOLIMERIZAVEL COR C2 ESMALTE
+    - Nome no descritivo: "" → "RESINA FOTOPOLIMERIZÁVEL C2 ESMALTE"
+- **[DESCRITIVO]** `4150717` RESINA FOTOPOLIMERIZAVEL COR C3 ESMALTE
+    - Nome no descritivo: "" → "RESINA FOTOPOLIMERIZÁVEL C3 ESMALTE"
+
+<!-- sessao:{"data":"2026-12-02T11:53:31.900Z","autor":"Caio César Borges de Oliveira","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4150736","material":"RESINA FOTOPOLIMERIZAVEL COR A1 ESMALTE","campos":[{"campo":"nome_descritivo","de":"","para":"RESINA FOTOPOLIMERIZÁVEL A1 ESMALTE"}]},{"tipo":"descritivo","codigo":"4150726","material":"RESINA FOTOPOLIMERIZAVEL COR A4 ESMALTE","campos":[{"campo":"nome_descritivo","de":"","para":"RESINA FOTOPOLIMERIZÁVEL A4 ESMALTE"}]},{"tipo":"descritivo","codigo":"4150721","material":"RESINA FOTOPOLIMERIZAVEL COR B2 ESMALTE","campos":[{"campo":"nome_descritivo","de":"","para":"RESINA FOTOPOLIMERIZÁVEL B2 ESMALTE"}]},{"tipo":"descritivo","codigo":"4150720","material":"RESINA FOTOPOLIMERIZAVEL COR B3 ESMALTE","campos":[{"campo":"nome_descritivo","de":"","para":"RESINA FOTOPOLIMERIZÁVEL B3 ESMALTE"}]},{"tipo":"descritivo","codigo":"4150719","material":"RESINA FOTOPOLIMERIZAVEL COR C2 ESMALTE","campos":[{"campo":"nome_descritivo","de":"","para":"RESINA FOTOPOLIMERIZÁVEL C2 ESMALTE"}]},{"tipo":"descritivo","codigo":"4150717","material":"RESINA FOTOPOLIMERIZAVEL COR C3 ESMALTE","campos":[{"campo":"nome_descritivo","de":"","para":"RESINA FOTOPOLIMERIZÁVEL C3 ESMALTE"}]}]} -->
 
 ## 02/12/2026, 08:52 — Caio César Borges de Oliveira
 
