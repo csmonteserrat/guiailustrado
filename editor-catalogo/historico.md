@@ -4,13 +4,24 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 172  
-Última atualização: 08/12/2026, 21:38  
+Total de sessões registradas: 173  
+Última atualização: 09/12/2026, 01:01  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 09/12/2026, 01:01 — Naiara Cristine
+
+Sessão 173 · 1 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 1 descritivo
+
+- **[DESCRITIVO]** `4151262` POTE PARA INSTRUMENTAIS
+    - Descritivo: "" → "Pote para instrumentais, indicado para o armazenamento de instrumentais de acordo com a necessidade, seja após o uso clínico ou para o transporte seguro em atividades externas. Composto por polipropileno (PP) rígido e translúcido (cor cristal), material atóxico e livre de BPA (bisfenol-A), seguro para contato indireto e limpeza frequente, com componentes adicionais em polímero plástico na cor escura. Apresenta formato retangular baixo com capacidade de 28,2 litros, corpo e tampa translúcidos que permitem visualizar o conteúdo interno sem precisar abrir a tampa, tampa removível com relevo superior estrutural e fechamento seguro por meio de travas/grampos laterais de pressão na cor escura, alças laterais integradas para manuseio e quatro rodinhas inferiores para facilitar o deslizamento. Apresentado em unidade avulsa. A embalagem deve conter dados de identificação, lote, procedência, rastreabilidade, responsável técnico, garantia, certificações de qualidade conforme padrões internacionais e normas da ABNT, além do registro na ANVISA."
+
+<!-- sessao:{"data":"2026-12-09T04:01:29.700Z","autor":"Naiara Cristine","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4151262","material":"POTE PARA INSTRUMENTAIS","campos":[{"campo":"descritivo","de":"","para":"Pote para instrumentais, indicado para o armazenamento de instrumentais de acordo com a necessidade, seja após o uso clínico ou para o transporte seguro em atividades externas. Composto por polipropileno (PP) rígido e translúcido (cor cristal), material atóxico e livre de BPA (bisfenol-A), seguro para contato indireto e limpeza frequente, com componentes adicionais em polímero plástico na cor escura. Apresenta formato retangular baixo com capacidade de 28,2 litros, corpo e tampa translúcidos que permitem visualizar o conteúdo interno sem precisar abrir a tampa, tampa removível com relevo superior estrutural e fechamento seguro por meio de travas/grampos laterais de pressão na cor escura, alças laterais integradas para manuseio e quatro rodinhas inferiores para facilitar o deslizamento. Apresentado em unidade avulsa. A embalagem deve conter dados de identificação, lote, procedência, rastreabilidade, responsável técnico, garantia, certificações de qualidade conforme padrões internacionais e normas da ABNT, além do registro na ANVISA."}]}]} -->
 
 ## 08/12/2026, 21:38 — Naiara Cristine
 
