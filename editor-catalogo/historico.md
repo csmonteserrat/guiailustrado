@@ -4,13 +4,24 @@ Registro automático das edições feitas no `produtos.csv` pelo editor do catá
 As sessões aparecem da mais recente para a mais antiga.
 Não edite este arquivo à mão: ele é lido e reescrito pelo editor.
 
-Total de sessões registradas: 175  
-Última atualização: 09/12/2026, 16:00  
+Total de sessões registradas: 176  
+Última atualização: 11/12/2026, 17:54  
 Este arquivo guarda a partir da sessão 101. As anteriores estão no arquivo fechado `historico-001.md`, com até 100 sessões cada.
 
 <!-- volumes:{"anteriores":100,"arquivos":["historico-001.md"],"ate":"2026-10-15T13:18:34.568Z"} -->
 
 ---
+
+## 11/12/2026, 17:54 — Fabiana Cunha Bleyer
+
+Sessão 176 · 1 alteração(ões) · 847 itens no arquivo após a edição
+
+**Resumo:** 1 descritivo
+
+- **[DESCRITIVO]** `4151272` CLOREXIDINA 2% GEL (CAIXA COM 2 SERINGAS)
+    - Descritivo: "Gel de digluconato de clorexidina a 2%, indicado para irrigação e desinfecção de canais radiculares, auxiliar na instrumentação endodôntica e assepsia de preparos cavitários. Possui potente ação bactericida, baixa toxicidade, não lesando os tecidos periapicais. Apresenta substantividade com efeito residual de aproximadamente 48 horas, elevada capacidade de umidificação da dentina, facilitando a penetração de sistemas adesivos hidrofílicos, sem interferir na adesão dos agentes de união e sem manchar restaurações. Composição: digluconato de clorexidina 2%, metilparabeno, hidroxietilcelulose e água deionizada. Apresentação: embalagem contendo 2 seringas com 3 g cada e 3 bicos aplicadores, com dados de identificação, lote, procedência e rastreabilidade, responsável técnico, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA." → "Gel de digluconato de clorexidina a 2%, indicado para desinfecção de canais radiculares, auxiliar na instrumentação endodôntica e assepsia de preparos cavitários. Possui potente ação bactericida, baixa toxicidade, não lesando os tecidos periapicais. Apresenta substantividade com efeito residual de aproximadamente 48 horas, elevada capacidade de umidificação da dentina, facilitando a penetração de sistemas adesivos hidrofílicos, sem interferir na adesão dos agentes de união e sem manchar restaurações. Composição: digluconato de clorexidina 2%, associado a uma base hidrossolúvel (natrosol / hidroxietilcelulose). Apresentação: embalagem contendo 2 seringas com 3 g cada e 3 bicos aplicadores, com dados de identificação, lote, procedência e rastreabilidade, responsável técnico, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA."
+
+<!-- sessao:{"data":"2026-12-11T20:54:59.208Z","autor":"Fabiana Cunha Bleyer","origem":"","total":847,"alteracoes":[{"tipo":"descritivo","codigo":"4151272","material":"CLOREXIDINA 2% GEL (CAIXA COM 2 SERINGAS)","campos":[{"campo":"descritivo","de":"Gel de digluconato de clorexidina a 2%, indicado para irrigação e desinfecção de canais radiculares, auxiliar na instrumentação endodôntica e assepsia de preparos cavitários. Possui potente ação bactericida, baixa toxicidade, não lesando os tecidos periapicais. Apresenta substantividade com efeito residual de aproximadamente 48 horas, elevada capacidade de umidificação da dentina, facilitando a penetração de sistemas adesivos hidrofílicos, sem interferir na adesão dos agentes de união e sem manchar restaurações. Composição: digluconato de clorexidina 2%, metilparabeno, hidroxietilcelulose e água deionizada. Apresentação: embalagem contendo 2 seringas com 3 g cada e 3 bicos aplicadores, com dados de identificação, lote, procedência e rastreabilidade, responsável técnico, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA.","para":"Gel de digluconato de clorexidina a 2%, indicado para desinfecção de canais radiculares, auxiliar na instrumentação endodôntica e assepsia de preparos cavitários. Possui potente ação bactericida, baixa toxicidade, não lesando os tecidos periapicais. Apresenta substantividade com efeito residual de aproximadamente 48 horas, elevada capacidade de umidificação da dentina, facilitando a penetração de sistemas adesivos hidrofílicos, sem interferir na adesão dos agentes de união e sem manchar restaurações. Composição: digluconato de clorexidina 2%, associado a uma base hidrossolúvel (natrosol / hidroxietilcelulose). Apresentação: embalagem contendo 2 seringas com 3 g cada e 3 bicos aplicadores, com dados de identificação, lote, procedência e rastreabilidade, responsável técnico, garantia, certificações (fabricado de acordo com padrões internacionais de qualidade, normas da ABNT) e registro na ANVISA."}]}]} -->
 
 ## 09/12/2026, 16:00 — Caio César Borges de Oliveira
 
