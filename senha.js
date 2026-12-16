@@ -44,34 +44,67 @@
     return s;
   }
 
-  /* Esconde a página até a senha ser aceita */
+  /* Esconde a página até a senha ser aceita. Visual: fundo de vidro com as
+     cores dos blocos do catálogo (as mesmas do admin.css) e o bloco central
+     no estilo da tela de bloqueio do Mac. As cores ficam aqui porque nem
+     todas as páginas de admin carregam o admin.css. */
   var estilo = document.createElement('style');
   estilo.id = 'senha-estilo';
-  estilo.textContent =
-    'body>*:not(#senha-tela){display:none!important}' +
-    '#senha-tela{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:16px;' +
-    'background:#f4f3ef;font:16px/1.4 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#1b1b1b;z-index:2147483647}' +
-    '#senha-tela form{background:#fff;border-radius:14px;box-shadow:0 6px 30px rgba(0,0,0,.08);padding:28px;width:100%;max-width:340px}' +
-    '#senha-tela h1{font-size:20px;margin:0 0 6px}#senha-tela p{margin:0 0 16px;color:#555;font-size:14px}' +
-    '#senha-tela input{width:100%;box-sizing:border-box;font:inherit;font-size:18px;padding:10px 12px;border:1.5px solid #bbb;border-radius:9px;letter-spacing:.15em}' +
-    '#senha-tela input:focus{outline:none;border-color:#1b1b1b}' +
-    '#senha-tela button{margin-top:12px;width:100%;font:inherit;font-weight:600;padding:10px;border:0;border-radius:9px;background:#1b1b1b;color:#fff;cursor:pointer}' +
-    '#senha-tela .erro{color:#a02a14;font-size:14px;min-height:20px;margin:8px 0 0}' +
-    '@media (prefers-color-scheme:dark){#senha-tela{background:#151515;color:#eee}#senha-tela form{background:#222}' +
-    '#senha-tela p{color:#aaa}#senha-tela input{background:#151515;color:#eee;border-color:#555}#senha-tela input:focus{border-color:#eee}' +
-    '#senha-tela button{background:#eee;color:#151515}}';
+  estilo.textContent = [
+    'body>*:not(#senha-tela){display:none!important}',
+    '#senha-tela{--st-texto:#1c2233;--st-sec:#5a6377;--st-ter:#8b93a5;--st-acento:#167f8f;--st-acento-suave:rgba(61,193,211,.22);',
+    '--st-erro:#cf4a6d;--st-vidro:rgba(255,255,255,.55);--st-vidro-borda:rgba(255,255,255,.85);--st-fundo:#eef2f6;',
+    '--st-sombra:0 2px 6px rgba(28,34,51,.06),0 18px 40px rgba(28,34,51,.12);',
+    'position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;padding:16px;',
+    'font:14px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,Roboto,Arial,sans-serif;',
+    '-webkit-font-smoothing:antialiased;color:var(--st-texto);',
+    'background:radial-gradient(circle at 18% 22%,rgba(84,109,229,.35),transparent 40%),',
+    'radial-gradient(circle at 82% 18%,rgba(61,193,211,.38),transparent 42%),',
+    'radial-gradient(circle at 75% 85%,rgba(217,115,63,.28),transparent 40%),',
+    'radial-gradient(circle at 22% 82%,rgba(87,75,144,.30),transparent 42%),var(--st-fundo)}',
+    '#senha-tela form{width:100%;max-width:330px;text-align:center;margin:0}',
+    '#senha-tela .st-avatar{width:96px;height:96px;margin:0 auto 18px;border-radius:50%;display:flex;align-items:center;justify-content:center;',
+    'background:var(--st-vidro);border:1px solid var(--st-vidro-borda);box-shadow:var(--st-sombra);color:var(--st-acento);',
+    'backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%)}',
+    '#senha-tela svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}',
+    '#senha-tela .st-avatar svg{width:42px;height:42px;stroke-width:1.7}',
+    '#senha-tela h1{font:700 24px/1.15 -apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",system-ui,Roboto,Arial,sans-serif;letter-spacing:-.025em;margin:0;color:var(--st-texto)}',
+    '#senha-tela .st-sub{margin:4px 0 0;font-size:14px;font-weight:500;color:var(--st-sec)}',
+    '#senha-tela .st-campo{position:relative;margin-top:24px}',
+    '#senha-tela input{display:block;width:100%;box-sizing:border-box;height:46px;margin:0;border:1px solid var(--st-vidro-borda);border-radius:999px;',
+    'padding:0 54px 0 20px;font:inherit;font-size:17px;letter-spacing:.2em;color:var(--st-texto);background:var(--st-vidro);',
+    'box-shadow:var(--st-sombra);outline:none;backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%)}',
+    '#senha-tela input::placeholder{letter-spacing:normal;color:var(--st-ter)}',
+    '#senha-tela input:focus{border-color:var(--st-acento);box-shadow:0 0 0 4px var(--st-acento-suave),var(--st-sombra)}',
+    '#senha-tela .st-seta{position:absolute;right:6px;top:6px;width:34px;height:34px;padding:0;border:0;border-radius:50%;cursor:pointer;',
+    'display:flex;align-items:center;justify-content:center;background:var(--st-acento);color:#fff;transition:transform .15s}',
+    '#senha-tela .st-seta:active{transform:scale(.92)}',
+    '#senha-tela .st-seta svg{width:18px;height:18px;stroke-width:2.4}',
+    '#senha-tela .st-dica{margin:14px 0 0;font-size:12.5px;color:var(--st-sec)}',
+    '#senha-tela .st-erro{margin:10px 0 0;min-height:20px;font-size:13px;font-weight:600;color:var(--st-erro)}',
+    '#senha-tela .st-treme{animation:st-treme .35s}',
+    '@keyframes st-treme{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}',
+    '@media (prefers-reduced-motion:reduce){#senha-tela .st-treme{animation:none}}',
+    '@media (prefers-color-scheme:dark){#senha-tela{--st-texto:#e9edf5;--st-sec:#a7b0c2;--st-ter:#7d879b;--st-acento:#3dc1d3;',
+    '--st-acento-suave:rgba(61,193,211,.25);--st-erro:#f07a98;--st-vidro:rgba(40,46,60,.55);--st-vidro-borda:rgba(255,255,255,.12);--st-fundo:#12161f;',
+    '--st-sombra:0 2px 6px rgba(0,0,0,.3),0 18px 40px rgba(0,0,0,.35)}',
+    '#senha-tela .st-seta{color:#0d1b22}}'
+  ].join('');
   document.head.appendChild(estilo);
 
   function montar() {
     var tela = document.createElement('div');
     tela.id = 'senha-tela';
     tela.innerHTML =
-      '<form autocomplete="on"><h1>Área administrativa</h1>' +
-      '<p>Digite a senha do grupo. Ela fica salva neste navegador.</p>' +
-      '<input type="password" id="senha-campo" name="password" inputmode="numeric" autocomplete="current-password" aria-label="Senha" required>' +
-      '<button type="submit">Entrar</button><p class="erro" role="alert"></p></form>';
+      '<form autocomplete="on">' +
+      '<div class="st-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2.4"/><path d="M8.5 10.5V8a3.5 3.5 0 017 0v2.5"/></svg></div>' +
+      '<h1>Área administrativa</h1><p class="st-sub">GT Materiais</p>' +
+      '<div class="st-campo"><input type="password" id="senha-campo" name="password" inputmode="numeric" autocomplete="current-password" placeholder="Senha" aria-label="Senha" required>' +
+      '<button type="submit" class="st-seta" aria-label="Entrar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>' +
+      '<p class="st-erro" role="alert"></p>' +
+      '<p class="st-dica">Digite a senha do grupo. Ela fica salva neste navegador.</p></form>';
     document.body.appendChild(tela);
-    var campo = tela.querySelector('input'), erro = tela.querySelector('.erro');
+    var campo = tela.querySelector('input'), erro = tela.querySelector('.st-erro'), caixa = tela.querySelector('.st-campo');
     /* Se a senha for digitada em outra aba já aberta, esta libera sozinha */
     window.addEventListener('storage', function (ev) {
       if (ev.key === CHAVE && ev.newValue === HASH) { tela.remove(); estilo.remove(); }
@@ -85,6 +118,7 @@
         estilo.remove();
       } else {
         erro.textContent = 'Senha errada. Tente de novo.';
+        caixa.classList.remove('st-treme'); void caixa.offsetWidth; caixa.classList.add('st-treme');
         campo.select();
       }
     });
