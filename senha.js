@@ -1,49 +1,64 @@
-/* Senha das páginas administrativas.
-   Carregado no <head> de cada página de admin. Pede a senha uma vez e
-   guarda no navegador (localStorage), então as outras abas e as
-   próximas visitas já entram direto. O site é estático e público: isto
-   só afasta curiosos. Quem altera o catálogo continua precisando da
-   chave do GitHub, como antes.
-   Para trocar a senha: rode no terminal
-     node -e "console.log(require('crypto').createHash('sha256').update('guiailustrado-admin:NOVASENHA').digest('hex'))"
-   e cole o resultado em HASH. Todos terão de digitar a senha nova. */
+/* Entrada das páginas administrativas.
+   Carregado no <head> de cada página de admin. Em vez de uma senha fixa,
+   pede o nome da pessoa e a chave do GitHub (a mesma que publica as
+   alterações). A chave é conferida no GitHub na hora: só entra quem tem
+   uma chave válida com permissão de escrita no repositório. Depois disso
+   nome e chave ficam no navegador (localStorage 'editor-autor' e
+   'gh-token', as mesmas que o painel e o editor já usam), então as outras
+   abas e as próximas visitas entram direto.
+   A cada página aberta a chave é conferida de novo em segundo plano. Se
+   ela vencer ou for cancelada, a tela volta a aparecer pedindo outra.
+   Se o GitHub não responder (rede bloqueada), quem já entrou antes
+   continua entrando.
+   Remover a chave em "Gerenciar a chave" também fecha o acesso.
+   O site é estático e público: isto protege o painel, não os arquivos
+   do repositório, que continuam legíveis no GitHub. */
 (function () {
-  var SAL = 'guiailustrado-admin:';
-  var HASH = '7ce9eb91ef0a8595d916c763a9289f9360f372320d6aadc93d8584ef9be7de37';
-  var CHAVE = 'admin-acesso';
+  var DONO = 'csmonteserrat', REPO = 'guiailustrado';
+  var CHAVE_TOKEN = 'gh-token', CHAVE_AUTOR = 'editor-autor', CHAVE_OK = 'admin-acesso-gh';
+  /* Mesmos nomes da lista PESSOAS do admin.html. Quem não está aqui usa "Outro nome". */
+  var NOMES = ['Ana Carolina Oliveira Peres', 'Caio César Borges de Oliveira', 'Ihan Vitor Cardoso',
+    'Maria Nazaré Gallotti M. Goulart', 'Miguel Cardoso Nora', 'Valeska Maddalozzo Pivatto'];
 
-  function ler() { try { return localStorage.getItem(CHAVE); } catch (e) { return null; } }
-  function gravar(v) { try { localStorage.setItem(CHAVE, v); } catch (e) {} }
-  if (ler() === HASH) return;
+  function ler(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  function gravar(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function apagar(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  apagar('admin-acesso'); /* sobra da senha fixa antiga */
 
-  /* SHA-256 em JavaScript puro (funciona também abrindo o arquivo direto do computador) */
-  function sha256(txt) {
-    var K = [], H = [], i, j;
-    function primo(n) { for (var d = 2; d * d <= n; d++) if (n % d === 0) return false; return true; }
-    function frac(x) { return ((x - Math.floor(x)) * 4294967296) | 0; }
-    for (i = 2, j = 0; j < 64; i++) if (primo(i)) { if (j < 8) H[j] = frac(Math.pow(i, 1 / 2)); K[j++] = frac(Math.pow(i, 1 / 3)); }
-    var b = unescape(encodeURIComponent(txt)), w = [], l = b.length * 8;
-    for (i = 0; i < b.length; i++) w[i >> 2] |= b.charCodeAt(i) << (24 - (i % 4) * 8);
-    w[l >> 5] |= 0x80 << (24 - l % 32);
-    w[((l + 64 >> 9) << 4) + 15] = l;
-    function r(x, n) { return (x >>> n) | (x << (32 - n)); }
-    for (i = 0; i < w.length; i += 16) {
-      var W = [], a = H[0], c = H[1], d = H[2], e = H[3], f = H[4], g = H[5], h = H[6], k = H[7];
-      for (j = 0; j < 64; j++) {
-        if (j < 16) W[j] = w[i + j] | 0;
-        else W[j] = (r(W[j - 2], 17) ^ r(W[j - 2], 19) ^ (W[j - 2] >>> 10)) + W[j - 7] + (r(W[j - 15], 7) ^ r(W[j - 15], 18) ^ (W[j - 15] >>> 3)) + W[j - 16] | 0;
-        var t1 = k + (r(f, 6) ^ r(f, 11) ^ r(f, 25)) + ((f & g) ^ (~f & h)) + K[j] + W[j] | 0;
-        var t2 = (r(a, 2) ^ r(a, 13) ^ r(a, 22)) + ((a & c) ^ (a & d) ^ (c & d)) | 0;
-        k = h; h = g; g = f; f = e + t1 | 0; e = d; d = c; c = a; a = t1 + t2 | 0;
-      }
-      H[0] = H[0] + a | 0; H[1] = H[1] + c | 0; H[2] = H[2] + d | 0; H[3] = H[3] + e | 0;
-      H[4] = H[4] + f | 0; H[5] = H[5] + g | 0; H[6] = H[6] + h | 0; H[7] = H[7] + k | 0;
-    }
-    var s = '';
-    for (i = 0; i < 8; i++) s += ('00000000' + (H[i] >>> 0).toString(16)).slice(-8);
-    return s;
+  /* Pergunta ao GitHub se a chave vale e pode escrever no repositório.
+     Responde 'ok', 'invalida', 'sem-escrita' ou 'sem-rede'. */
+  function conferir(token) {
+    return fetch('https://api.github.com/repos/' + DONO + '/' + REPO, {
+      headers: { 'Accept': 'application/vnd.github+json', 'Authorization': 'Bearer ' + token,
+                 'X-GitHub-Api-Version': '2022-11-28' }, cache: 'no-store'
+    }).then(function (r) {
+      if (r.status === 401) return 'invalida';
+      if (r.status === 403 || r.status === 404) return 'sem-escrita';
+      if (!r.ok) return 'sem-rede';
+      return r.json().then(function (j) { return j.permissions && j.permissions.push ? 'ok' : 'sem-escrita'; });
+    }, function () { return 'sem-rede'; });
   }
 
+  var liberado = ler(CHAVE_OK) === '1' && ler(CHAVE_TOKEN) && ler(CHAVE_AUTOR);
+  var estilo, motivoInicial = '';
+  if (liberado) {
+    /* Já entrou antes: abre direto e confere em segundo plano */
+    conferir(ler(CHAVE_TOKEN)).then(function (res) {
+      if (res === 'invalida' || res === 'sem-escrita') {
+        apagar(CHAVE_OK);
+        motivoInicial = res === 'invalida'
+          ? 'Sua chave não vale mais (venceu ou foi cancelada). Cole uma chave nova.'
+          : 'Sua chave não tem mais permissão de escrita no repositório. Cole outra.';
+        bloquear();
+      }
+    });
+    return;
+  }
+  bloquear();
+
+  function bloquear() {
+  estilo = document.createElement('style');
+  estilo.id = 'senha-estilo';
   /* Esconde a página até a senha ser aceita. Visual: fundo de vidro com as
      cores dos blocos do catálogo (as mesmas do admin.css) e o bloco central
      no estilo da tela de bloqueio do Mac. As cores ficam aqui porque nem
@@ -70,7 +85,7 @@
     '#senha-tela .st-avatar svg{width:42px;height:42px;stroke-width:1.7}',
     '#senha-tela h1{font:700 24px/1.15 -apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",system-ui,Roboto,Arial,sans-serif;letter-spacing:-.025em;margin:0;color:var(--st-texto)}',
     '#senha-tela .st-sub{margin:4px 0 0;font-size:14px;font-weight:500;color:var(--st-sec)}',
-    '#senha-tela .st-campo{position:relative;margin-top:24px}',
+    '#senha-tela .st-campos{margin-top:24px}#senha-tela .st-campo{position:relative}',
     '#senha-tela input{display:block;width:100%;box-sizing:border-box;height:46px;margin:0;border:1px solid var(--st-vidro-borda);border-radius:999px;',
     'padding:0 54px 0 20px;font:inherit;font-size:17px;letter-spacing:.2em;color:var(--st-texto);background:var(--st-vidro);',
     'box-shadow:var(--st-sombra);outline:none;backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%)}',
@@ -80,7 +95,18 @@
     'display:flex;align-items:center;justify-content:center;background:var(--st-acento);color:#fff;transition:transform .15s}',
     '#senha-tela .st-seta:active{transform:scale(.92)}',
     '#senha-tela .st-seta svg{width:18px;height:18px;stroke-width:2.4}',
+    '#senha-tela select,#senha-tela .st-nome{display:block;width:100%;box-sizing:border-box;height:46px;margin:0 0 10px;border:1px solid var(--st-vidro-borda);border-radius:999px;',
+    'padding:0 20px;font:inherit;font-size:15px;color:var(--st-texto);background:var(--st-vidro);box-shadow:var(--st-sombra);outline:none;',
+    '-webkit-appearance:none;appearance:none;backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%)}',
+    '#senha-tela select{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M7 10l5 5 5-5%27 fill=%27none%27 stroke=%27%238b93a5%27 stroke-width=%272%27 stroke-linecap=%27round%27/%3E%3C/svg%3E");',
+    'background-repeat:no-repeat;background-position:right 16px center;background-size:18px;padding-right:44px;cursor:pointer}',
+    '#senha-tela select:focus,#senha-tela .st-nome:focus{border-color:var(--st-acento);box-shadow:0 0 0 4px var(--st-acento-suave),var(--st-sombra)}',
+    '#senha-tela .st-nome.st-oculto{display:none}',
+    '#senha-tela input.st-chave{letter-spacing:normal;font-size:15px}',
+    '#senha-tela .st-seta:disabled{opacity:.55;cursor:wait}',
+    '#senha-tela .st-dica a{color:var(--st-acento);font-weight:600;text-decoration:none}',
     '#senha-tela .st-dica{margin:14px 0 0;font-size:12.5px;color:var(--st-sec)}',
+    '#senha-tela .st-erro.st-espera{color:var(--st-sec)}',
     '#senha-tela .st-erro{margin:10px 0 0;min-height:20px;font-size:13px;font-weight:600;color:var(--st-erro)}',
     '#senha-tela .st-treme{animation:st-treme .35s}',
     '@keyframes st-treme{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}',
@@ -91,37 +117,69 @@
     '#senha-tela .st-seta{color:#0d1b22}}'
   ].join('');
   document.head.appendChild(estilo);
+  if (document.body) montar(); else document.addEventListener('DOMContentLoaded', montar);
+  }
+
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   function montar() {
+    if (document.getElementById('senha-tela')) return;
+    var autor = ler(CHAVE_AUTOR), naLista = NOMES.indexOf(autor) >= 0;
     var tela = document.createElement('div');
     tela.id = 'senha-tela';
     tela.innerHTML =
-      '<form autocomplete="on">' +
+      '<form autocomplete="off">' +
       '<div class="st-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2.4"/><path d="M8.5 10.5V8a3.5 3.5 0 017 0v2.5"/></svg></div>' +
       '<h1>Área administrativa</h1><p class="st-sub">GT Materiais</p>' +
-      '<div class="st-campo"><input type="password" id="senha-campo" name="password" inputmode="numeric" autocomplete="current-password" placeholder="Senha" aria-label="Senha" required>' +
-      '<button type="submit" class="st-seta" aria-label="Entrar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>' +
+      '<div class="st-campos">' +
+      '<select aria-label="Seu nome" required><option value="">Seu nome</option>' +
+      NOMES.map(function (n) { return '<option' + (n === autor ? ' selected' : '') + '>' + esc(n) + '</option>'; }).join('') +
+      '<option value="__outro"' + (autor && !naLista ? ' selected' : '') + '>Outro nome...</option></select>' +
+      '<input type="text" class="st-nome' + (autor && !naLista ? '' : ' st-oculto') + '" placeholder="Nome e sobrenome" aria-label="Nome e sobrenome" value="' + (naLista ? '' : esc(autor)) + '">' +
+      '<div class="st-campo"><input type="password" class="st-chave" placeholder="Chave do GitHub" aria-label="Chave do GitHub" spellcheck="false" autocapitalize="off" required>' +
+      '<button type="submit" class="st-seta" aria-label="Entrar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div>' +
       '<p class="st-erro" role="alert"></p>' +
-      '<p class="st-dica">Digite a senha do grupo. Ela fica salva neste navegador.</p></form>';
+      '<p class="st-dica">Use a chave do GitHub do grupo, a mesma que publica as alterações. O nome e a chave ficam salvos neste navegador.</p></form>';
     document.body.appendChild(tela);
-    var campo = tela.querySelector('input'), erro = tela.querySelector('.st-erro'), caixa = tela.querySelector('.st-campo');
-    /* Se a senha for digitada em outra aba já aberta, esta libera sozinha */
-    window.addEventListener('storage', function (ev) {
-      if (ev.key === CHAVE && ev.newValue === HASH) { tela.remove(); estilo.remove(); }
+    var sel = tela.querySelector('select'), outro = tela.querySelector('.st-nome'),
+        campo = tela.querySelector('.st-chave'), bt = tela.querySelector('.st-seta'),
+        erro = tela.querySelector('.st-erro'), caixa = tela.querySelector('.st-campos');
+    function sair() { tela.remove(); if (estilo) estilo.remove(); }
+    function avisar(t, espera) {
+      erro.textContent = t; erro.classList.toggle('st-espera', !!espera);
+      if (!espera) { caixa.classList.remove('st-treme'); void caixa.offsetWidth; caixa.classList.add('st-treme'); }
+    }
+    if (motivoInicial) avisar(motivoInicial, true);
+    sel.addEventListener('change', function () {
+      outro.classList.toggle('st-oculto', sel.value !== '__outro');
+      (sel.value === '__outro' ? outro : campo).focus();
     });
-    campo.focus();
+    /* Se entrar em outra aba já aberta, esta libera sozinha */
+    window.addEventListener('storage', function (ev) {
+      if (ev.key === CHAVE_OK && ev.newValue === '1') sair();
+    });
+    (sel.value ? campo : sel).focus();
     tela.querySelector('form').addEventListener('submit', function (ev) {
       ev.preventDefault();
-      if (sha256(SAL + campo.value) === HASH) {
-        gravar(HASH);
-        tela.remove();
-        estilo.remove();
-      } else {
-        erro.textContent = 'Senha errada. Tente de novo.';
-        caixa.classList.remove('st-treme'); void caixa.offsetWidth; caixa.classList.add('st-treme');
-        campo.select();
-      }
+      var nome = (sel.value === '__outro' ? outro.value : sel.value).trim();
+      var token = campo.value.trim();
+      if (!nome) { avisar('Escolha o seu nome.'); (sel.value === '__outro' ? outro : sel).focus(); return; }
+      if (!token) { avisar('Cole a chave do GitHub.'); campo.focus(); return; }
+      bt.disabled = true;
+      avisar('Conferindo a chave no GitHub...', true);
+      conferir(token).then(function (res) {
+        bt.disabled = false;
+        if (res === 'ok') {
+          gravar(CHAVE_AUTOR, nome); gravar(CHAVE_TOKEN, token); gravar(CHAVE_OK, '1');
+          sair();
+        } else if (res === 'invalida') {
+          avisar('O GitHub não reconheceu esta chave. Ela pode estar incompleta, vencida ou cancelada.'); campo.select();
+        } else if (res === 'sem-escrita') {
+          avisar('Esta chave não tem permissão de escrita no catálogo.'); campo.select();
+        } else {
+          avisar('Não consegui falar com o GitHub. Verifique a internet e tente de novo.');
+        }
+      });
     });
   }
-  if (document.body) montar(); else document.addEventListener('DOMContentLoaded', montar);
 })();
