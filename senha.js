@@ -17,8 +17,9 @@
   var DONO = 'csmonteserrat', REPO = 'guiailustrado';
   var CHAVE_TOKEN = 'gh-token', CHAVE_AUTOR = 'editor-autor', CHAVE_OK = 'admin-acesso-gh';
   /* Mesmos nomes da lista PESSOAS do admin.html. Quem não está aqui usa "Outro nome". */
-  var NOMES = ['Ana Carolina Oliveira Peres', 'Caio César Borges de Oliveira', 'Ihan Vitor Cardoso',
-    'Maria Nazaré Gallotti M. Goulart', 'Miguel Cardoso Nora', 'Valeska Maddalozzo Pivatto'];
+  var NOMES = ['Ana Carolina Oliveira Peres', 'Caio César Borges de Oliveira', 'Fabiana Cunha Bleyer',
+    'Ihan Vitor Cardoso', 'Maria Nazaré Gallotti M. Goulart', 'Miguel Cardoso Nora', 'Naiara Cristine da Costa',
+    'Valeska Maddalozzo Pivatto'];
 
   function ler(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
   function gravar(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
