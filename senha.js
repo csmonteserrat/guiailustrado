@@ -64,8 +64,6 @@
      cores dos blocos do catálogo (as mesmas do admin.css) e o bloco central
      no estilo da tela de bloqueio do Mac. As cores ficam aqui porque nem
      todas as páginas de admin carregam o admin.css. */
-  var estilo = document.createElement('style');
-  estilo.id = 'senha-estilo';
   estilo.textContent = [
     'body>*:not(#senha-tela){display:none!important}',
     '#senha-tela{--st-texto:#1c2233;--st-sec:#5a6377;--st-ter:#8b93a5;--st-acento:#167f8f;--st-acento-suave:rgba(61,193,211,.22);',
@@ -145,7 +143,6 @@
     var sel = tela.querySelector('select'), outro = tela.querySelector('.st-nome'),
         campo = tela.querySelector('.st-chave'), bt = tela.querySelector('.st-seta'),
         erro = tela.querySelector('.st-erro'), caixa = tela.querySelector('.st-campos');
-    function sair() { tela.remove(); if (estilo) estilo.remove(); }
     function avisar(t, espera) {
       erro.textContent = t; erro.classList.toggle('st-espera', !!espera);
       if (!espera) { caixa.classList.remove('st-treme'); void caixa.offsetWidth; caixa.classList.add('st-treme'); }
@@ -157,7 +154,7 @@
     });
     /* Se entrar em outra aba já aberta, esta libera sozinha */
     window.addEventListener('storage', function (ev) {
-      if (ev.key === CHAVE_OK && ev.newValue === '1') sair();
+      if (ev.key === CHAVE_OK && ev.newValue === '1') location.reload();
     });
     (sel.value ? campo : sel).focus();
     tela.querySelector('form').addEventListener('submit', function (ev) {
@@ -172,7 +169,10 @@
         bt.disabled = false;
         if (res === 'ok') {
           gravar(CHAVE_AUTOR, nome); gravar(CHAVE_TOKEN, token); gravar(CHAVE_OK, '1');
-          sair();
+          /* Recarrega para a página já abrir sabendo o nome e a chave
+             (ela leu o navegador antes de a chave ser salva). */
+          avisar('Entrando...', true);
+          location.reload();
         } else if (res === 'invalida') {
           avisar('O GitHub não reconheceu esta chave. Ela pode estar incompleta, vencida ou cancelada.'); campo.select();
         } else if (res === 'sem-escrita') {
